@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+.btn1{
+    height: 40px;width: 100px;
+    border: 1px solid  #9a60fe8b;;
+   color:  #5f1fcd;;
+    border-radius: 10px;
+   
+}
+.over{
+    top: 200px;
+    height: 300px;
+    left: 100px;
+    
+}
